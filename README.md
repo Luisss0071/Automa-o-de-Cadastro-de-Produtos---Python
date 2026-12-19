@@ -73,3 +73,9 @@ Script em Python para automatizar o cadastro em lote de produtos a partir de um 
 - **Tempo de carregamento da página:** caso sua internet ou o site demorem mais para abrir, aumente `PAUSE_LOADING` em `config.py`.
 - **Resolução da tela:** se os cliques caírem fora dos campos no seu monitor, execute o script da pasta `utils/` (`python utils/get_mouse_position.py`) para capturar as coordenadas corretas do mouse e atualize `EMAIL_FIELD_POSITION` e `FIRST_FIELD_REGISTER_POSITION` em `config.py`.
 - **Parada de emergência:** para interromper a automação a qualquer momento, mova rapidamente o cursor do mouse para o canto superior esquerdo da tela.
+
+## Créditos e Evolução do Projeto
+
+A ideia inicial e o site de treinamento utilizados neste projeto foram inspirados em uma aula ao vivo de Python da **Hashtag Treinamentos** (professor Lira).
+
+A partir da proposta original, o código foi **totalmente reescrito e refatorado** para fins de estudo e portfólio, substituindo o uso de `pandas` por bibliotecas nativas (`csv` e `pathlib`), modularizando a arquitetura (`config.py`, `automation.py`, `main.py` e `utils/`), adicionando proteções de credenciais com `.env` e incluindo validações prévias (*fail fast*).
